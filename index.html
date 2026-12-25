@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>应用主页 · Phantom Observatory</title>
+<style>
+:root{color-scheme:light;--ink:#172b3b;--sub:#43586a;--teal:#086756;--line:#cbd9d5}*{box-sizing:border-box}body{margin:auto;max-width:820px;padding:0 clamp(20px,5vw,50px);font:17px/1.82 system-ui,"Microsoft YaHei",sans-serif;background:#f8faf8;color:var(--ink)}header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:24px 0}header{border-bottom:1px solid var(--line)}a{color:var(--teal);text-underline-offset:4px}header strong{letter-spacing:-.4px}header strong:before{content:'◉';color:var(--teal);padding-right:10px}main{padding:42px 0 52px}h1{font-size:clamp(29px,5vw,43px);line-height:1.26;letter-spacing:-.02em;margin:10px 0 24px}h2{font-size:21px;margin:32px 0 6px}p{color:var(--sub);margin:7px 0 15px}small{color:var(--teal);font-size:13px;font-weight:650;letter-spacing:.08em}code{font-size:.92em;color:var(--teal);background:#e2eee9;padding:2px 6px}footer{border-top:1px solid var(--line);font-size:14px;color:var(--sub)}.intro{font-size:19px}nav{display:flex;gap:20px;font-size:15px}</style></head>
+<body><header><strong>Phantom Observatory</strong><nav><a href="index.html">应用主页</a><a href="privacy.html">隐私政策</a></nav></header><main><small>个人研究工具</small><h1>Phantom Observatory</h1>
+<p class="intro">Phantom Observatory 为个人研究记录公开市场行情，保存接收时间、订单簿变化和合约信息，方便日后还原当时可见的报价。</p>
+<h2>为什么需要 Google Drive？</h2><p>经使用者授权后，采集程序通过 rclone 把压缩行情文件、校验清单和质量报告存到该使用者的 Google Drive。程序可回读归档，检查文件是否完整。它不提供交易、下单或账户托管功能。</p>
+<h2>授权范围</h2><p>应用仅请求 <code>drive.file</code> 文件权限，用于处理由本应用创建或由使用者明确授权给本应用的文件，不申请读取整个云盘。这个网站只提供说明，不收集登录信息。授权由使用者从 rclone 启动，在 Google 页面完成。</p>
+<p><a href="privacy.html">查看数据使用、存储和撤销授权说明 →</a></p></main><footer><span>Phantom Observatory</span><a href="privacy.html">隐私政策</a></footer></body></html>
